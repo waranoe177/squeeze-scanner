@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T14:45:23+00:00",
+  "generated_at": "2026-12-16T08:58:30+00:00",
   "as_of": "2026-12-14",
-  "universe": 158,
+  "universe": 159,
   "fired_count": 3,
   "fired": [
     {
@@ -10,12 +10,12 @@
       "direction": "bear",
       "grade": "A++",
       "close": 300.1099853515625,
-      "rsi": 37.04198691974724,
-      "ppo": -1.0645781838860813,
+      "rsi": 37.04198691434727,
+      "ppo": -1.0645781838894521,
       "squeeze_on": true,
-      "moxie_w": -4.52212475575478,
-      "atr": 7.246142010640175,
-      "ema21": 310.5228627374193,
+      "moxie_w": -4.522124402878732,
+      "atr": 7.246142010494264,
+      "ema21": 310.5228627374377,
       "lit_bull": 1,
       "moxie_up": false,
       "lit_bear": 7,
@@ -53,12 +53,12 @@
       "direction": "bear",
       "grade": "A++",
       "close": 148.35000610351562,
-      "rsi": 39.15750586663124,
-      "ppo": -2.365249194145614,
+      "rsi": 39.15750584546685,
+      "ppo": -2.365249194789642,
       "squeeze_on": true,
-      "moxie_w": -7.866600939557287,
-      "atr": 8.149081033050628,
-      "ema21": 161.93181441962375,
+      "moxie_w": -7.866601127593553,
+      "atr": 8.149081025841639,
+      "ema21": 161.93181442105003,
       "lit_bull": 1,
       "moxie_up": false,
       "lit_bear": 7,
@@ -91,47 +91,47 @@
       "weekly_chart": "charts/QCOM_weekly.png"
     },
     {
-      "symbol": "RTY=F",
-      "date": "2026-12-14",
+      "symbol": "NQ=F",
+      "date": "2026-12-15",
       "direction": "bear",
       "grade": "A++",
-      "close": 2623.199951171875,
-      "rsi": 35.57377363749025,
-      "ppo": -0.9143446217658365,
+      "close": 25748.5,
+      "rsi": 38.709214407066085,
+      "ppo": -1.4497082954432121,
       "squeeze_on": true,
-      "moxie_w": -89.52519273514875,
-      "atr": 56.576102712381235,
-      "ema21": 2722.978573751253,
+      "moxie_w": -1499.4360254895548,
+      "atr": 841.7481639607031,
+      "ema21": 26840.019952079794,
       "lit_bull": 1,
       "moxie_up": false,
       "lit_bear": 7,
-      "target_up": 2864.4188,
-      "target_dn": 2581.5383,
-      "stop": 2538.3358,
-      "score": 16.3,
+      "target_up": 28944.3904,
+      "target_dn": 24735.6495,
+      "stop": 24485.8778,
+      "score": 15.6,
       "conviction_grade": "C",
       "score_parts": {
-        "symbol": "RTY=F",
-        "date": "2026-12-14",
+        "symbol": "NQ=F",
+        "date": "2026-12-15",
         "direction": "bear",
-        "score": 16.3,
+        "score": 15.6,
         "grade": "C",
         "signal_grade": "A++",
         "confluence": 10.0,
-        "strength": 6.3,
-        "rr": 0.49,
-        "atr_pct": 2.16,
+        "strength": 5.6,
+        "rr": 0.8,
+        "atr_pct": 3.27,
         "parts": {
-          "momentum": 3.9,
-          "moxie": 1.7,
+          "momentum": 4.0,
+          "moxie": 0.5,
           "freshness": 0.0,
-          "risk_reward": 0.7
+          "risk_reward": 1.1
         }
       },
-      "prov_target": 2481.76,
-      "prov_stop": 2708.06,
-      "chart": "charts/RTY=F.png",
-      "weekly_chart": "charts/RTY=F_weekly.png"
+      "prov_target": 23644.13,
+      "prov_stop": 27011.12,
+      "chart": "charts/NQ=F.png",
+      "weekly_chart": "charts/NQ=F_weekly.png"
     }
   ],
   "stale_fired": [],
@@ -162,7 +162,6 @@
     "SOFI",
     "DKNG",
     "ES=F",
-    "YM=F",
     "CL=F",
     "QQQ",
     "XLK",
@@ -186,6 +185,7 @@
     "BRK-B",
     "CAT",
     "WMT",
+    "NKE",
     "SBUX",
     "CMCSA",
     "VZ",
@@ -203,7 +203,6 @@
     "ARKK",
     "BKNG",
     "RIVN",
-    "NQ=F",
     "GC=F",
     "SI=F",
     "JETS",
@@ -352,11 +351,6 @@
       "lean": "bear"
     },
     {
-      "symbol": "YM=F",
-      "lit": 6,
-      "lean": "bear"
-    },
-    {
       "symbol": "CL=F",
       "lit": 6,
       "lean": "bear"
@@ -472,6 +466,11 @@
       "lean": "bear"
     },
     {
+      "symbol": "NKE",
+      "lit": 5,
+      "lean": "bear"
+    },
+    {
       "symbol": "SBUX",
       "lit": 5,
       "lean": "bear"
@@ -553,11 +552,6 @@
     },
     {
       "symbol": "RIVN",
-      "lit": 5,
-      "lean": "bear"
-    },
-    {
-      "symbol": "NQ=F",
       "lit": 5,
       "lean": "bear"
     },
