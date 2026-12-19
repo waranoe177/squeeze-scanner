@@ -1,155 +1,197 @@
 {
-  "generated_at": "2026-12-18T00:01:16+00:00",
-  "as_of": "2026-12-17",
+  "generated_at": "2026-12-19T00:01:06+00:00",
+  "as_of": "2026-12-18",
   "universe": 159,
-  "fired_count": 3,
+  "fired_count": 4,
   "fired": [
     {
+      "symbol": "VZ",
+      "date": "2026-12-18",
+      "direction": "bull",
+      "grade": "A++",
+      "close": 50.11000061035156,
+      "rsi": 68.00114895640175,
+      "ppo": 1.1599075983718943,
+      "squeeze_on": true,
+      "moxie_w": 0.9366516826153265,
+      "atr": 1.0903365351600924,
+      "ema21": 47.83247621330816,
+      "lit_bull": 7,
+      "moxie_up": true,
+      "lit_bear": 1,
+      "target_up": 50.5583,
+      "target_dn": 45.1066,
+      "stop": 48.4745,
+      "score": 90.0,
+      "conviction_grade": "A+",
+      "score_parts": {
+        "symbol": "VZ",
+        "date": "2026-12-18",
+        "direction": "bull",
+        "score": 90.0,
+        "grade": "A+",
+        "signal_grade": "A++",
+        "confluence": 60.0,
+        "strength": 30.0,
+        "rr": 0.27,
+        "atr_pct": 2.18,
+        "parts": {
+          "momentum": 15.4,
+          "moxie": 10.2,
+          "freshness": 4.0,
+          "risk_reward": 0.4
+        }
+      },
+      "prov_target": 52.84,
+      "prov_stop": 48.47,
+      "chart": "charts/VZ.png",
+      "weekly_chart": "charts/VZ_weekly.png"
+    },
+    {
       "symbol": "XLRE",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "direction": "bull",
       "grade": "A",
-      "close": 44.209999084472656,
-      "rsi": 56.76101597860285,
-      "ppo": 0.1322701363019577,
+      "close": 44.29999923706055,
+      "rsi": 57.735307241539616,
+      "ppo": 0.2162195417793315,
       "squeeze_on": true,
-      "moxie_w": 0.29923109004855497,
-      "atr": 0.6410521523388915,
-      "ema21": 43.74381896065644,
+      "moxie_w": 0.3164618436452713,
+      "atr": 0.6416656246455907,
+      "ema21": 43.794380803965836,
       "lit_bull": 6,
       "moxie_up": true,
       "lit_bear": 1,
-      "target_up": 45.3464,
-      "target_dn": 42.1412,
-      "stop": 43.2484,
-      "score": 70.2,
+      "target_up": 45.3985,
+      "target_dn": 42.1902,
+      "stop": 43.3375,
+      "score": 71.5,
       "conviction_grade": "A",
       "score_parts": {
         "symbol": "XLRE",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "direction": "bull",
-        "score": 70.2,
+        "score": 71.5,
         "grade": "A",
         "signal_grade": "A",
         "confluence": 52.0,
-        "strength": 18.2,
-        "rr": 1.18,
+        "strength": 19.5,
+        "rr": 1.14,
         "atr_pct": 1.45,
         "parts": {
-          "momentum": 7.4,
+          "momentum": 8.7,
           "moxie": 9.2,
           "freshness": 0.0,
-          "risk_reward": 1.6
+          "risk_reward": 1.5
         }
       },
-      "prov_target": 45.81,
-      "prov_stop": 43.25,
+      "prov_target": 45.9,
+      "prov_stop": 43.34,
       "chart": "charts/XLRE.png",
       "weekly_chart": "charts/XLRE_weekly.png"
     },
     {
-      "symbol": "UAL",
-      "date": "2026-12-17",
-      "direction": "bear",
-      "grade": "A++",
-      "close": 105.19999694824219,
-      "rsi": 47.874074236166564,
-      "ppo": -0.30783833668239985,
+      "symbol": "PG",
+      "date": "2026-12-18",
+      "direction": "bull",
+      "grade": "A",
+      "close": 174.27999877929688,
+      "rsi": 59.085654029753634,
+      "ppo": 0.5025951045538192,
       "squeeze_on": true,
-      "moxie_w": -0.8489833070094129,
-      "atr": 4.762393442064508,
-      "ema21": 106.7803166058981,
-      "lit_bull": 1,
+      "moxie_w": 6.590716609709515,
+      "atr": 2.794613013146936,
+      "ema21": 172.35596043576234,
+      "lit_bull": 5,
       "moxie_up": false,
-      "lit_bear": 7,
-      "target_up": 118.6863,
-      "target_dn": 94.8743,
-      "stop": 98.0564,
-      "score": 22.0,
-      "conviction_grade": "C",
+      "lit_bear": 1,
+      "target_up": 179.3425,
+      "target_dn": 165.3694,
+      "stop": 170.0881,
+      "score": 55.4,
+      "conviction_grade": "B",
       "score_parts": {
-        "symbol": "UAL",
-        "date": "2026-12-17",
-        "direction": "bear",
-        "score": 22.0,
-        "grade": "C",
-        "signal_grade": "A++",
-        "confluence": 10.0,
-        "strength": 12.0,
-        "rr": 1.45,
-        "atr_pct": 4.53,
+        "symbol": "PG",
+        "date": "2026-12-18",
+        "direction": "bull",
+        "score": 55.4,
+        "grade": "B",
+        "signal_grade": "A",
+        "confluence": 40.0,
+        "strength": 15.4,
+        "rr": 1.21,
+        "atr_pct": 1.6,
         "parts": {
-          "momentum": 5.6,
-          "moxie": 4.5,
-          "freshness": 0.0,
-          "risk_reward": 1.9
-        }
-      },
-      "prov_target": 93.29,
-      "prov_stop": 112.34,
-      "chart": "charts/UAL.png",
-      "weekly_chart": "charts/UAL_weekly.png"
-    },
-    {
-      "symbol": "JETS",
-      "date": "2026-12-17",
-      "direction": "bear",
-      "grade": "A++",
-      "close": 27.520000457763672,
-      "rsi": 45.91191877210969,
-      "ppo": -0.5525747718631239,
-      "squeeze_on": true,
-      "moxie_w": -0.05166175591294733,
-      "atr": 0.8895619640876253,
-      "ema21": 28.12035089027121,
-      "lit_bull": 1,
-      "moxie_up": false,
-      "lit_bear": 7,
-      "target_up": 30.3443,
-      "target_dn": 25.8964,
-      "stop": 26.1857,
-      "score": 20.0,
-      "conviction_grade": "C",
-      "score_parts": {
-        "symbol": "JETS",
-        "date": "2026-12-17",
-        "direction": "bear",
-        "score": 20.0,
-        "grade": "C",
-        "signal_grade": "A++",
-        "confluence": 10.0,
-        "strength": 10.0,
-        "rr": 1.22,
-        "atr_pct": 3.23,
-        "parts": {
-          "momentum": 4.1,
-          "moxie": 4.3,
+          "momentum": 7.0,
+          "moxie": 6.8,
           "freshness": 0.0,
           "risk_reward": 1.6
         }
       },
-      "prov_target": 25.3,
-      "prov_stop": 28.85,
-      "chart": "charts/JETS.png",
-      "weekly_chart": "charts/JETS_weekly.png"
+      "prov_target": 181.27,
+      "prov_stop": 170.09,
+      "chart": "charts/PG.png",
+      "weekly_chart": "charts/PG_weekly.png"
+    },
+    {
+      "symbol": "AMGN",
+      "date": "2026-12-18",
+      "direction": "bull",
+      "grade": "A",
+      "close": 475.5400085449219,
+      "rsi": 56.1378655431678,
+      "ppo": 0.5708144519308667,
+      "squeeze_on": true,
+      "moxie_w": 8.206433281129257,
+      "atr": 11.68673239987284,
+      "ema21": 469.31167363557165,
+      "lit_bull": 5,
+      "moxie_up": false,
+      "lit_bear": 1,
+      "target_up": 498.5285,
+      "target_dn": 440.0948,
+      "stop": 458.0099,
+      "score": 53.0,
+      "conviction_grade": "C",
+      "score_parts": {
+        "symbol": "AMGN",
+        "date": "2026-12-18",
+        "direction": "bull",
+        "score": 53.0,
+        "grade": "C",
+        "signal_grade": "A",
+        "confluence": 40.0,
+        "strength": 13.0,
+        "rr": 1.31,
+        "atr_pct": 2.46,
+        "parts": {
+          "momentum": 6.1,
+          "moxie": 5.2,
+          "freshness": 0.0,
+          "risk_reward": 1.7
+        }
+      },
+      "prov_target": 504.76,
+      "prov_stop": 458.01,
+      "chart": "charts/AMGN.png",
+      "weekly_chart": "charts/AMGN_weekly.png"
     }
   ],
   "stale_fired": [],
   "stale_count": 0,
   "watching": [
-    "ABBV",
-    "DE",
+    "MRK",
+    "GE",
+    "CMCSA",
     "T",
-    "KO",
-    "DAL",
-    "INTU",
-    "CL=F",
+    "UAL",
     "IYR",
+    "JETS",
     "HYG",
     "GLD",
     "SLV",
     "GOOGL",
-    "NFLX",
+    "AMD",
     "INTC",
     "MU",
     "AMAT",
@@ -160,62 +202,63 @@
     "GS",
     "MS",
     "LLY",
-    "MRK",
-    "CAT",
-    "GE",
-    "NKE",
-    "VZ",
-    "PG",
+    "ABBV",
+    "TMO",
+    "DE",
+    "KO",
     "PM",
-    "CL",
     "FCX",
-    "MRVL",
-    "HOOD",
+    "DAL",
     "SOFI",
     "DKNG",
-    "BKNG",
-    "RIVN",
+    "INTU",
     "GC=F",
     "SI=F",
+    "CL=F",
     "QQQ",
     "XLK",
     "SMH",
-    "ORCL",
+    "AMZN",
+    "NFLX",
     "QCOM",
     "KLAC",
-    "SNOW",
     "SCHW",
-    "BRK-B",
     "UNH",
-    "TMO",
     "MCD",
-    "CMCSA",
-    "PEP",
+    "CL",
     "SMCI",
     "ARM",
     "VRT",
     "ON",
-    "DDOG",
-    "ARKK",
+    "HOOD",
     "ISRG",
-    "ES=F",
+    "BKNG",
+    "RIVN",
     "NQ=F",
     "TLT",
-    "AMZN",
-    "AMD",
     "TXN",
-    "DELL"
+    "SNOW",
+    "BRK-B",
+    "HON",
+    "PEP",
+    "DELL",
+    "ES=F"
   ],
   "watching_detail": [
     {
-      "symbol": "ABBV",
+      "symbol": "MRK",
       "lit": 6,
       "lean": "bear"
     },
     {
-      "symbol": "DE",
+      "symbol": "GE",
       "lit": 6,
-      "lean": "bear"
+      "lean": "bull"
+    },
+    {
+      "symbol": "CMCSA",
+      "lit": 6,
+      "lean": "bull"
     },
     {
       "symbol": "T",
@@ -223,22 +266,7 @@
       "lean": "bull"
     },
     {
-      "symbol": "KO",
-      "lit": 6,
-      "lean": "bear"
-    },
-    {
-      "symbol": "DAL",
-      "lit": 6,
-      "lean": "bear"
-    },
-    {
-      "symbol": "INTU",
-      "lit": 6,
-      "lean": "bear"
-    },
-    {
-      "symbol": "CL=F",
+      "symbol": "UAL",
       "lit": 6,
       "lean": "bear"
     },
@@ -246,6 +274,11 @@
       "symbol": "IYR",
       "lit": 5,
       "lean": "bull"
+    },
+    {
+      "symbol": "JETS",
+      "lit": 5,
+      "lean": "bear"
     },
     {
       "symbol": "HYG",
@@ -268,9 +301,9 @@
       "lean": "bear"
     },
     {
-      "symbol": "NFLX",
+      "symbol": "AMD",
       "lit": 5,
-      "lean": "bear"
+      "lean": "bull"
     },
     {
       "symbol": "INTC",
@@ -323,42 +356,27 @@
       "lean": "bear"
     },
     {
-      "symbol": "MRK",
+      "symbol": "ABBV",
       "lit": 5,
       "lean": "bear"
     },
     {
-      "symbol": "CAT",
+      "symbol": "TMO",
+      "lit": 5,
+      "lean": "bull"
+    },
+    {
+      "symbol": "DE",
       "lit": 5,
       "lean": "bear"
     },
     {
-      "symbol": "GE",
-      "lit": 5,
-      "lean": "bull"
-    },
-    {
-      "symbol": "NKE",
+      "symbol": "KO",
       "lit": 5,
       "lean": "bear"
-    },
-    {
-      "symbol": "VZ",
-      "lit": 5,
-      "lean": "bull"
-    },
-    {
-      "symbol": "PG",
-      "lit": 5,
-      "lean": "bull"
     },
     {
       "symbol": "PM",
-      "lit": 5,
-      "lean": "bear"
-    },
-    {
-      "symbol": "CL",
       "lit": 5,
       "lean": "bear"
     },
@@ -368,12 +386,7 @@
       "lean": "bear"
     },
     {
-      "symbol": "MRVL",
-      "lit": 5,
-      "lean": "bull"
-    },
-    {
-      "symbol": "HOOD",
+      "symbol": "DAL",
       "lit": 5,
       "lean": "bear"
     },
@@ -388,12 +401,7 @@
       "lean": "bear"
     },
     {
-      "symbol": "BKNG",
-      "lit": 5,
-      "lean": "bear"
-    },
-    {
-      "symbol": "RIVN",
+      "symbol": "INTU",
       "lit": 5,
       "lean": "bear"
     },
@@ -404,6 +412,11 @@
     },
     {
       "symbol": "SI=F",
+      "lit": 5,
+      "lean": "bear"
+    },
+    {
+      "symbol": "CL=F",
       "lit": 5,
       "lean": "bear"
     },
@@ -423,7 +436,12 @@
       "lean": "bear"
     },
     {
-      "symbol": "ORCL",
+      "symbol": "AMZN",
+      "lit": 4,
+      "lean": "bull"
+    },
+    {
+      "symbol": "NFLX",
       "lit": 4,
       "lean": "bear"
     },
@@ -438,17 +456,7 @@
       "lean": "bear"
     },
     {
-      "symbol": "SNOW",
-      "lit": 4,
-      "lean": "bear"
-    },
-    {
       "symbol": "SCHW",
-      "lit": 4,
-      "lean": "bear"
-    },
-    {
-      "symbol": "BRK-B",
       "lit": 4,
       "lean": "bear"
     },
@@ -458,22 +466,12 @@
       "lean": "bear"
     },
     {
-      "symbol": "TMO",
-      "lit": 4,
-      "lean": "bull"
-    },
-    {
       "symbol": "MCD",
       "lit": 4,
       "lean": "bull"
     },
     {
-      "symbol": "CMCSA",
-      "lit": 4,
-      "lean": "bull"
-    },
-    {
-      "symbol": "PEP",
+      "symbol": "CL",
       "lit": 4,
       "lean": "bear"
     },
@@ -485,7 +483,7 @@
     {
       "symbol": "ARM",
       "lit": 4,
-      "lean": "bear"
+      "lean": "bull"
     },
     {
       "symbol": "VRT",
@@ -495,15 +493,10 @@
     {
       "symbol": "ON",
       "lit": 4,
-      "lean": "bear"
-    },
-    {
-      "symbol": "DDOG",
-      "lit": 4,
       "lean": "bull"
     },
     {
-      "symbol": "ARKK",
+      "symbol": "HOOD",
       "lit": 4,
       "lean": "bear"
     },
@@ -513,7 +506,12 @@
       "lean": "bear"
     },
     {
-      "symbol": "ES=F",
+      "symbol": "BKNG",
+      "lit": 4,
+      "lean": "bear"
+    },
+    {
+      "symbol": "RIVN",
       "lit": 4,
       "lean": "bear"
     },
@@ -528,24 +526,39 @@
       "lean": "bull"
     },
     {
-      "symbol": "AMZN",
-      "lit": 3,
-      "lean": "bear"
-    },
-    {
-      "symbol": "AMD",
-      "lit": 3,
-      "lean": "bull"
-    },
-    {
       "symbol": "TXN",
       "lit": 3,
       "lean": "bear"
     },
     {
+      "symbol": "SNOW",
+      "lit": 3,
+      "lean": "bull"
+    },
+    {
+      "symbol": "BRK-B",
+      "lit": 3,
+      "lean": "bear"
+    },
+    {
+      "symbol": "HON",
+      "lit": 3,
+      "lean": "bear"
+    },
+    {
+      "symbol": "PEP",
+      "lit": 3,
+      "lean": "bull"
+    },
+    {
       "symbol": "DELL",
       "lit": 3,
       "lean": "bull"
+    },
+    {
+      "symbol": "ES=F",
+      "lit": 3,
+      "lean": "bear"
     }
   ]
 }
