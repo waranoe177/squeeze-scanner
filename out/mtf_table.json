@@ -313,36 +313,6 @@
       }
     },
     {
-      "symbol": "/BTC",
-      "direction": "sell",
-      "cells": {
-        "WK": {
-          "side": "S",
-          "run": 3,
-          "squeeze": false,
-          "text": "S: 3"
-        },
-        "3D": {
-          "side": "S",
-          "run": 10,
-          "squeeze": false,
-          "text": "S: 10"
-        },
-        "2D": {
-          "side": null,
-          "run": 0,
-          "squeeze": false,
-          "text": "\u2014"
-        },
-        "1D": {
-          "side": null,
-          "run": 0,
-          "squeeze": false,
-          "text": "\u2014"
-        }
-      }
-    },
-    {
       "symbol": "IBIT",
       "direction": "sell",
       "cells": {
@@ -393,6 +363,36 @@
           "run": 7,
           "squeeze": false,
           "text": "S: 7"
+        },
+        "1D": {
+          "side": null,
+          "run": 0,
+          "squeeze": false,
+          "text": "\u2014"
+        }
+      }
+    },
+    {
+      "symbol": "/BTC",
+      "direction": "sell",
+      "cells": {
+        "WK": {
+          "side": "S",
+          "run": 4,
+          "squeeze": false,
+          "text": "S: 4"
+        },
+        "3D": {
+          "side": "S",
+          "run": 10,
+          "squeeze": false,
+          "text": "S: 10"
+        },
+        "2D": {
+          "side": null,
+          "run": 0,
+          "squeeze": false,
+          "text": "\u2014"
         },
         "1D": {
           "side": null,
