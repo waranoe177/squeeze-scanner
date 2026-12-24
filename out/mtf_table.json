@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "timeframes": [
     "WK",
     "3D",
@@ -7,8 +7,8 @@
     "1D"
   ],
   "counts": {
-    "buy": 12,
-    "sell": 9,
+    "buy": 17,
+    "sell": 4,
     "mixed": 0
   },
   "rows": [
@@ -24,15 +24,15 @@
         },
         "3D": {
           "side": "B",
-          "run": 1,
-          "squeeze": true,
-          "text": "* B: 1"
-        },
-        "2D": {
-          "side": "B",
           "run": 2,
           "squeeze": true,
           "text": "* B: 2"
+        },
+        "2D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
         },
         "1D": {
           "side": "B",
@@ -54,21 +54,51 @@
         },
         "3D": {
           "side": "B",
-          "run": 1,
-          "squeeze": false,
-          "text": "B: 1"
-        },
-        "2D": {
-          "side": "B",
           "run": 2,
           "squeeze": false,
           "text": "B: 2"
+        },
+        "2D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
         },
         "1D": {
           "side": "B",
           "run": 8,
           "squeeze": false,
           "text": "B: 8"
+        }
+      }
+    },
+    {
+      "symbol": "V",
+      "direction": "buy",
+      "cells": {
+        "WK": {
+          "side": "B",
+          "run": 1,
+          "squeeze": false,
+          "text": "B: 1"
+        },
+        "3D": {
+          "side": "B",
+          "run": 1,
+          "squeeze": false,
+          "text": "B: 1"
+        },
+        "2D": {
+          "side": null,
+          "run": 0,
+          "squeeze": true,
+          "text": "\u2014"
+        },
+        "1D": {
+          "side": null,
+          "run": 0,
+          "squeeze": true,
+          "text": "\u2014"
         }
       }
     },
@@ -84,21 +114,21 @@
         },
         "3D": {
           "side": "B",
-          "run": 2,
-          "squeeze": false,
-          "text": "B: 2"
-        },
-        "2D": {
-          "side": "B",
           "run": 3,
           "squeeze": false,
           "text": "B: 3"
         },
-        "1D": {
-          "side": null,
-          "run": 0,
+        "2D": {
+          "side": "B",
+          "run": 4,
           "squeeze": false,
-          "text": "\u2014"
+          "text": "B: 4"
+        },
+        "1D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
         }
       }
     },
@@ -114,21 +144,21 @@
         },
         "3D": {
           "side": "B",
-          "run": 5,
-          "squeeze": true,
-          "text": "* B: 5"
+          "run": 6,
+          "squeeze": false,
+          "text": "B: 6"
         },
         "2D": {
           "side": "B",
-          "run": 2,
+          "run": 3,
           "squeeze": false,
-          "text": "B: 2"
+          "text": "B: 3"
         },
         "1D": {
           "side": "B",
           "run": 3,
-          "squeeze": true,
-          "text": "* B: 3"
+          "squeeze": false,
+          "text": "B: 3"
         }
       }
     },
@@ -144,15 +174,15 @@
         },
         "3D": {
           "side": "B",
-          "run": 1,
+          "run": 2,
           "squeeze": false,
-          "text": "B: 1"
+          "text": "B: 2"
         },
         "2D": {
-          "side": "B",
-          "run": 1,
+          "side": null,
+          "run": 0,
           "squeeze": false,
-          "text": "B: 1"
+          "text": "\u2014"
         },
         "1D": {
           "side": null,
@@ -174,15 +204,15 @@
         },
         "3D": {
           "side": "B",
-          "run": 6,
+          "run": 7,
           "squeeze": false,
-          "text": "B: 6"
+          "text": "B: 7"
         },
         "2D": {
           "side": "B",
-          "run": 9,
+          "run": 10,
           "squeeze": false,
-          "text": "B: 9"
+          "text": "B: 10"
         },
         "1D": {
           "side": null,
@@ -193,56 +223,26 @@
       }
     },
     {
-      "symbol": "ADBE",
-      "direction": "sell",
+      "symbol": "DIS",
+      "direction": "buy",
       "cells": {
         "WK": {
-          "side": "S",
-          "run": 2,
+          "side": "B",
+          "run": 8,
           "squeeze": false,
-          "text": "S: 2"
+          "text": "B: 8"
         },
         "3D": {
-          "side": "S",
-          "run": 5,
+          "side": "B",
+          "run": 1,
           "squeeze": false,
-          "text": "S: 5"
+          "text": "B: 1"
         },
         "2D": {
-          "side": null,
-          "run": 0,
+          "side": "B",
+          "run": 1,
           "squeeze": false,
-          "text": "\u2014"
-        },
-        "1D": {
-          "side": null,
-          "run": 0,
-          "squeeze": false,
-          "text": "\u2014"
-        }
-      }
-    },
-    {
-      "symbol": "BITO",
-      "direction": "sell",
-      "cells": {
-        "WK": {
-          "side": "S",
-          "run": 3,
-          "squeeze": false,
-          "text": "S: 3"
-        },
-        "3D": {
-          "side": "S",
-          "run": 9,
-          "squeeze": false,
-          "text": "S: 9"
-        },
-        "2D": {
-          "side": null,
-          "run": 0,
-          "squeeze": false,
-          "text": "\u2014"
+          "text": "B: 1"
         },
         "1D": {
           "side": null,
@@ -264,39 +264,9 @@
         },
         "3D": {
           "side": "S",
-          "run": 5,
+          "run": 6,
           "squeeze": false,
-          "text": "S: 5"
-        },
-        "2D": {
-          "side": null,
-          "run": 0,
-          "squeeze": false,
-          "text": "\u2014"
-        },
-        "1D": {
-          "side": null,
-          "run": 0,
-          "squeeze": false,
-          "text": "\u2014"
-        }
-      }
-    },
-    {
-      "symbol": "IBIT",
-      "direction": "sell",
-      "cells": {
-        "WK": {
-          "side": "S",
-          "run": 4,
-          "squeeze": false,
-          "text": "S: 4"
-        },
-        "3D": {
-          "side": "S",
-          "run": 10,
-          "squeeze": false,
-          "text": "S: 10"
+          "text": "S: 6"
         },
         "2D": {
           "side": null,
@@ -324,21 +294,111 @@
         },
         "3D": {
           "side": "S",
-          "run": 6,
+          "run": 7,
           "squeeze": false,
-          "text": "S: 6"
+          "text": "S: 7"
         },
         "2D": {
-          "side": "S",
-          "run": 8,
+          "side": null,
+          "run": 0,
           "squeeze": false,
-          "text": "S: 8"
+          "text": "\u2014"
         },
         "1D": {
           "side": null,
           "run": 0,
           "squeeze": false,
           "text": "\u2014"
+        }
+      }
+    },
+    {
+      "symbol": "GE",
+      "direction": "buy",
+      "cells": {
+        "WK": {
+          "side": null,
+          "run": 0,
+          "squeeze": true,
+          "text": "\u2014"
+        },
+        "3D": {
+          "side": "B",
+          "run": 1,
+          "squeeze": false,
+          "text": "B: 1"
+        },
+        "2D": {
+          "side": "B",
+          "run": 1,
+          "squeeze": true,
+          "text": "* B: 1"
+        },
+        "1D": {
+          "side": "B",
+          "run": 1,
+          "squeeze": false,
+          "text": "B: 1"
+        }
+      }
+    },
+    {
+      "symbol": "XLC",
+      "direction": "buy",
+      "cells": {
+        "WK": {
+          "side": null,
+          "run": 0,
+          "squeeze": true,
+          "text": "\u2014"
+        },
+        "3D": {
+          "side": "B",
+          "run": 1,
+          "squeeze": false,
+          "text": "B: 1"
+        },
+        "2D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
+        },
+        "1D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
+        }
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "buy",
+      "cells": {
+        "WK": {
+          "side": null,
+          "run": 0,
+          "squeeze": true,
+          "text": "\u2014"
+        },
+        "3D": {
+          "side": "B",
+          "run": 2,
+          "squeeze": true,
+          "text": "* B: 2"
+        },
+        "2D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
+        },
+        "1D": {
+          "side": "B",
+          "run": 5,
+          "squeeze": false,
+          "text": "B: 5"
         }
       }
     },
@@ -354,15 +414,15 @@
         },
         "3D": {
           "side": "B",
-          "run": 1,
-          "squeeze": false,
-          "text": "B: 1"
-        },
-        "2D": {
-          "side": "B",
           "run": 2,
           "squeeze": false,
           "text": "B: 2"
+        },
+        "2D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
         },
         "1D": {
           "side": "B",
@@ -384,15 +444,15 @@
         },
         "3D": {
           "side": "B",
-          "run": 1,
-          "squeeze": false,
-          "text": "B: 1"
-        },
-        "2D": {
-          "side": "B",
           "run": 2,
           "squeeze": false,
           "text": "B: 2"
+        },
+        "2D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
         },
         "1D": {
           "side": "B",
@@ -403,26 +463,26 @@
       }
     },
     {
-      "symbol": "XLC",
+      "symbol": "ZS",
       "direction": "buy",
       "cells": {
         "WK": {
           "side": null,
           "run": 0,
-          "squeeze": true,
+          "squeeze": false,
           "text": "\u2014"
         },
         "3D": {
           "side": "B",
-          "run": 1,
-          "squeeze": true,
-          "text": "* B: 1"
-        },
-        "2D": {
-          "side": "B",
           "run": 2,
           "squeeze": false,
           "text": "B: 2"
+        },
+        "2D": {
+          "side": "B",
+          "run": 3,
+          "squeeze": false,
+          "text": "B: 3"
         },
         "1D": {
           "side": "B",
@@ -444,21 +504,21 @@
         },
         "3D": {
           "side": "B",
-          "run": 2,
+          "run": 3,
           "squeeze": false,
-          "text": "B: 2"
+          "text": "B: 3"
         },
         "2D": {
           "side": "B",
-          "run": 6,
+          "run": 7,
           "squeeze": false,
-          "text": "B: 6"
+          "text": "B: 7"
         },
         "1D": {
-          "side": null,
-          "run": 0,
+          "side": "B",
+          "run": 4,
           "squeeze": false,
-          "text": "\u2014"
+          "text": "B: 4"
         }
       }
     },
@@ -474,45 +534,15 @@
         },
         "3D": {
           "side": "S",
-          "run": 1,
+          "run": 2,
           "squeeze": false,
-          "text": "S: 1"
+          "text": "S: 2"
         },
         "2D": {
           "side": "S",
-          "run": 3,
+          "run": 4,
           "squeeze": false,
-          "text": "S: 3"
-        },
-        "1D": {
-          "side": "S",
-          "run": 7,
-          "squeeze": false,
-          "text": "S: 7"
-        }
-      }
-    },
-    {
-      "symbol": "JNJ",
-      "direction": "sell",
-      "cells": {
-        "WK": {
-          "side": null,
-          "run": 0,
-          "squeeze": true,
-          "text": "\u2014"
-        },
-        "3D": {
-          "side": "S",
-          "run": 1,
-          "squeeze": true,
-          "text": "* S: 1"
-        },
-        "2D": {
-          "side": "S",
-          "run": 5,
-          "squeeze": true,
-          "text": "* S: 5"
+          "text": "S: 4"
         },
         "1D": {
           "side": null,
@@ -534,36 +564,6 @@
         },
         "3D": {
           "side": "S",
-          "run": 1,
-          "squeeze": true,
-          "text": "* S: 1"
-        },
-        "2D": {
-          "side": "S",
-          "run": 2,
-          "squeeze": true,
-          "text": "* S: 2"
-        },
-        "1D": {
-          "side": "S",
-          "run": 6,
-          "squeeze": false,
-          "text": "S: 6"
-        }
-      }
-    },
-    {
-      "symbol": "PFE",
-      "direction": "sell",
-      "cells": {
-        "WK": {
-          "side": null,
-          "run": 0,
-          "squeeze": true,
-          "text": "\u2014"
-        },
-        "3D": {
-          "side": "S",
           "run": 2,
           "squeeze": true,
           "text": "* S: 2"
@@ -571,14 +571,14 @@
         "2D": {
           "side": "S",
           "run": 3,
-          "squeeze": false,
-          "text": "S: 3"
+          "squeeze": true,
+          "text": "* S: 3"
         },
         "1D": {
-          "side": null,
-          "run": 0,
+          "side": "S",
+          "run": 6,
           "squeeze": false,
-          "text": "\u2014"
+          "text": "S: 6"
         }
       }
     },
@@ -613,7 +613,7 @@
       }
     },
     {
-      "symbol": "AVGO",
+      "symbol": "NET",
       "direction": "buy",
       "cells": {
         "WK": {
@@ -631,14 +631,14 @@
         "2D": {
           "side": "B",
           "run": 2,
-          "squeeze": true,
-          "text": "* B: 2"
+          "squeeze": false,
+          "text": "B: 2"
         },
         "1D": {
           "side": "B",
-          "run": 5,
+          "run": 2,
           "squeeze": false,
-          "text": "B: 5"
+          "text": "B: 2"
         }
       }
     }
